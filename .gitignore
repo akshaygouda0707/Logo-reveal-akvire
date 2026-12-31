@@ -1,0 +1,4 @@
+node_modules/
+reference_videos/
+akvire-reveal/akvire-audio.wav
+__pycache__/
